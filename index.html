@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arjan Phagura · Developer &amp; Founder of ReviewGateway</title>
+<title>Arjan Phagura · Developer &amp; Founder of ReviewGateway and studyed</title>
 <meta name="description" content="Arjan Phagura builds software with AI for real businesses. Looking for a creative software developer apprenticeship from September 2027.">
 <meta name="theme-color" content="#0B0B0C">
 <link rel="preload" href="assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
@@ -183,6 +183,21 @@ section{position:relative}
 .browser img{width:100%;height:auto;aspect-ratio:1110/550;object-fit:cover}
 
 
+
+.sd{padding:clamp(100px,15vh,170px) 0;background:rgba(17,17,19,.72);border-top:1px solid var(--line)}
+.sd .wrap{display:grid;grid-template-columns:minmax(300px,.9fr) 1.1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.sd-copy{display:flex;flex-direction:column;gap:22px}
+.sd-copy .desc{margin:0;color:var(--text-3);font-size:16px;max-width:48ch}
+.hero-meta .dot-live{flex:none}
+.sd .dot-dev{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.sd-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.sd-list li{padding-left:18px;border-left:2px solid var(--crimson-hi);font-size:15px;line-height:1.55;color:var(--text-3)}
+.sd-list b{display:block;color:var(--text);font-size:17px}
+.sd .ext{display:inline-flex;width:max-content;align-items:center;gap:6px;font-size:15px;font-weight:600;color:var(--text);text-decoration:none;padding:11px 18px;border-radius:999px;border:1px solid var(--line-2);background:rgba(255,255,255,.03);transition:border-color .25s,background .25s}
+.sd .ext:hover{border-color:var(--crimson-hi);background:rgba(200,25,44,.14)}
+.sd .ext:focus-visible{outline:2px solid var(--crimson-hi);outline-offset:2px}
+.sd .browser img{display:block;aspect-ratio:1100/960}
+@media (max-width:860px){.sd .wrap{grid-template-columns:1fr}}
 
 /* ---------- gallery (horizontal) ---------- */
 .gallery{background:rgba(17,17,19,.72);border-top:1px solid var(--line)}
@@ -367,11 +382,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <main id="top">
   <!-- HERO: the name is drawn in dots on the canvas -->
   <section class="hero" aria-label="Intro">
-    <h1 class="sr-only">Arjan Phagura, Developer &amp; Founder of ReviewGateway</h1>
+    <h1 class="sr-only">Arjan Phagura, Developer &amp; Founder of ReviewGateway and studyed</h1>
     <div class="hero-ui">
       <div class="hero-line">
         <p class="fade"><b>I build software with AI, for real businesses.</b> Looking for a creative software developer apprenticeship from September 2027.</p>
-        <div class="hero-meta fade d2"><span class="dot-live"></span>Developer &amp; Founder of ReviewGateway · Strood, Kent · Open to Kent and London</div>
+        <div class="hero-meta fade d2"><span class="dot-live"></span>Developer &amp; Founder of ReviewGateway and studyed · Strood, Kent · Open to Kent and London</div>
       </div>
     </div>
     <div class="scroll-cue fade d3" aria-hidden="true"></div>
@@ -412,7 +427,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <!-- STATEMENT -->
   <section class="statement" aria-label="What I do">
     <div class="stick"><div class="wrap">
-      <p id="statement">My review platform is currently live. I have also made the website for a DPF specialist and a CRM for Auto Assist Group. I've run social media accounts for local businesses, and I'm always building something new.</p>
+      <p id="statement">My review platform is currently live, and I'm building an AI revision website. I have also made the website for a DPF specialist and a CRM for Auto Assist Group. I've run social media accounts for local businesses, and I'm always building something new.</p>
     </div></div>
   </section>
 
@@ -422,7 +437,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="f-copy">
         <span class="pill"><span class="dot-live"></span>Live · My business</span>
         <h2 class="f-title">Review cards and feedback platform</h2>
-        <p class="desc"><b class="f-intro">My current main project is ReviewGateway.</b> <span class="d-rest">Local businesses put a Google review card on their counter. Customers tap it with their phone and land on a review website I built. Good reviews go to Google. Bad ones go privately to the owner. It's live on Vercel, and I'm setting up Stripe to take payments.</span></p>
+        <p class="desc"><b class="f-intro">My main project is ReviewGateway.</b> <span class="d-rest">Local businesses put a Google review card on their counter. Customers tap it with their phone and land on a review website I built. Good reviews go to Google. Bad ones go privately to the owner. It's live on Vercel, and I'm setting up Stripe to take payments.</span></p>
         <ol class="steps">
           <li class="on"><h3>A customer taps the review card</h3><p><span>The card sits on the counter. One tap with a phone opens the review page. No app needed.</span></p></li>
           <li><h3>They rate their visit</h3><p><span>A simple screen asks how it went, from one to five stars.</span></p></li>
@@ -478,6 +493,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </div>
   </section>
 
+
+  <!-- STUDYED -->
+  <section class="sd" id="studyed" aria-label="Studyed, my AI revision website">
+    <div class="wrap">
+      <div class="sd-copy rise">
+        <span class="pill"><span class="dot-dev"></span>In development · My project</span>
+        <h2 class="f-title">AI revision website for GCSE and A level</h2>
+        <p class="desc"><b class="f-intro">My newest project is studyed.</b> It's designed first for students with ADHD and dyslexia. You pick a course or upload your own notes, and it turns them into colourful flashcards and quizzes.</p>
+        <ul class="sd-list">
+          <li><b>One idea at a time</b>Short sentences, memory tricks, a focus timer, a reading ruler and dyslexia-friendly fonts.</li>
+          <li><b>Ask the AI</b>It answers questions about your cards, and changes them when you ask.</li>
+          <li><b>Three courses ready so far</b>GCSE Biology, Chemistry and Physics for Edexcel, written from the official specifications.</li>
+          <li><b>What's next</b>Better audio explanations and more courses. Then I plan to offer it to schools.</li>
+        </ul>
+        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>Claude API</span><span>Vercel</span></div>
+        <a class="ext magnetic" href="https://www.studyed.app/" target="_blank" rel="noopener">Try it at studyed.app <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="browser rise">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>studyed.app</span></div>
+        <img src="assets/studyed.webp" alt="A studyed chemistry topic: a focus timer and reading ruler at the top, coloured topic buttons, and a flashcard called Inside an atom" width="1100" height="960" loading="lazy">
+      </div>
+    </div>
+  </section>
 
   <!-- GALLERY -->
   <section class="gallery" id="more" aria-label="My other projects">
@@ -569,7 +607,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       </div>
     </div>
     <div class="marquee" aria-hidden="true"><div class="run" id="run">
-      <span>Web apps</span><span><em>✦</em></span><span>Dashboards</span><span><em>✦</em></span><span>Claude Code</span><span><em>✦</em></span><span>Vercel</span><span><em>✦</em></span><span>Stripe</span><span><em>✦</em></span><span>NFC</span><span><em>✦</em></span><span>PC builds</span><span><em>✦</em></span><span>Social media</span><span><em>✦</em></span>
+      <span>Web apps</span><span><em>✦</em></span><span>Dashboards</span><span><em>✦</em></span><span>Claude Code</span><span><em>✦</em></span><span>Next.js</span><span><em>✦</em></span><span>Vercel</span><span><em>✦</em></span><span>Stripe</span><span><em>✦</em></span><span>NFC</span><span><em>✦</em></span><span>PC builds</span><span><em>✦</em></span><span>Social media</span><span><em>✦</em></span>
     </div></div>
   </section>
 
